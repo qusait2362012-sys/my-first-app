@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MUGA | منصة المبادرات</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#0b1220;
+ color:white;
+}
+header{
+ padding:25px 8%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ border-bottom:1px solid #273449;
+}
+.logo{font-size:28px;font-weight:bold;color:#63d6c5}
+nav a{color:#cbd5e1;text-decoration:none;margin:12px}
+.hero{
+ min-height:75vh;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ padding:30px;
+}
+.hero h1{font-size:55px;margin-bottom:15px}
+.hero h1 span{color:#63d6c5}
+.hero p{color:#a9b8cc;font-size:19px;line-height:2}
+.btn{
+ background:#63d6c5;
+ color:#0b1220;
+ padding:14px 30px;
+ border:0;
+ border-radius:10px;
+ font-size:17px;
+ cursor:pointer;
+}
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:20px;
+ padding:40px 8%;
+}
+.card{
+ background:#172438;
+ padding:25px;
+ border-radius:15px;
+ border:1px solid #293c52;
+}
+.card h3{color:#63d6c5}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">MUGA</div>
+ <nav>
+  <a href="#features">المميزات</a>
+  <a href="#about">عن المنصة</a>
+ </nav>
+</header>
+<section class="hero" id="about">
+ <h1>معاً نصنع <span>التغيير</span></h1>
+ <p>منصة MUGA لتنظيم المبادرات وإدارة الفرق والمهام<br>
+ ومتابعة الإنجازات وصناعة أثر إيجابي في المجتمع.</p>
+ <button class="btn" onclick="alert('قريباً: تسجيل الدخول')">ابدأ الآن</button>
+</section>
+<section class="cards" id="features">
+ <div class="card">
+  <h3>إدارة الفرق</h3>
+  <p>تنظيم المشاركين وتوزيع المسؤوليات.</p>
+ </div>
+ <div class="card">
+  <h3>المهام</h3>
+  <p>متابعة المهام والإنجازات اليومية.</p>
+ </div>
+ <div class="card">
+  <h3>النقاط</h3>
+  <p>نظام تحفيزي لمتابعة تقدم المشاركين.</p>
+ </div>
+ <div class="card">
+  <h3>الذكاء الاصطناعي</h3>
+  <p>مساعد ذكي لدعم المبادرات وتطويرها.</p>
+ </div>
+</section>
+</body>
+</html>
